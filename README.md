@@ -1,4 +1,4 @@
-# 👋 Hi there, I'm b!ntang.exe/
+# Hi there, I'm b!n
 
 ---
 
